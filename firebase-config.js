@@ -1,4 +1,4 @@
-const firebaseConfig = {
+window.FB_CONFIG = {
   apiKey: "AIzaSyDHjyyyHpqKb4Diaa1lS5mK79PWMJ4fz9c",
   authDomain: "video-8f08c.firebaseapp.com",
   projectId: "video-8f08c",
